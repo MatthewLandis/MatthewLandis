@@ -11,9 +11,9 @@ I build full-stack web apps, from Angular frontends to .NET and Node backends. F
 ### Projects
 | Project | What it is | Built with | Links |
 |---|---|---|---|
-| **Expire** | Track the food in your fridge and see what's about to expire | Angular · ASP.NET Core · PostgreSQL | [Website](https://expire-production.up.railway.app/) · [Code](https://github.com/MatthewLandis/Expire) |
-| **Yu-Gi-Oh! Card Maker** | An ad-free card maker for making and saving custom cards | Angular · Express · PostgreSQL | [Website](https://cardmaker-frontend-production-47eb.up.railway.app/) · [Code](https://github.com/MatthewLandis/CardMaker) |
-| **Notebook** | Write stories anonymously and read others' at random | Angular · Express · PostgreSQL | [Website](https://notebook-frontend-production-cc83.up.railway.app/) · [Code](https://github.com/MatthewLandis/Notebook-Frontend) |
+| **Expire** | Track the food in your fridge and see what's about to expire | Angular · ASP.NET Core · PostgreSQL | [Website](https://expire-production.up.railway.app/)&nbsp;·&nbsp;[Code](https://github.com/MatthewLandis/Expire) |
+| **Yu-Gi-Oh! Card Maker** | An ad-free card maker for making and saving custom cards | Angular · Express · PostgreSQL | [Website](https://cardmaker-frontend-production-47eb.up.railway.app/)&nbsp;·&nbsp;[Code](https://github.com/MatthewLandis/CardMaker) |
+| **Notebook** | Write stories anonymously and read others' at random | Angular · Express · PostgreSQL | [Website](https://notebook-frontend-production-cc83.up.railway.app/)&nbsp;·&nbsp;[Code](https://github.com/MatthewLandis/Notebook-Frontend) |
 
 ### What I work with
 **Angular · TypeScript · C# / ASP.NET Core · Node.js / Express · PostgreSQL · Firebase · Railway**
