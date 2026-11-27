@@ -5,7 +5,7 @@ I'm a web developer with an Associate's Degree in Programming from Schoolcraft C
 I build full-stack web apps, from Angular frontends to .NET and Node backends. Find them below!
 
 <a href="https://www.matthewlandis.dev/">
-  <img src="https://github.com/user-attachments/assets/7e66fc2b-a9d3-4f26-abc1-25b9f99ef220" alt="Visit my portfolio" width="100%" />
+  <img src="docs/portfolio.jpg" alt="Matthew Landis portfolio home page" width="100%" />
 </a>
 
 ### Projects
